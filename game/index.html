@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidekeeper — The Last Bell of Marrow Harbor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Tidekeeper: petualangan point and click di Marrow Harbor"></canvas>
+  <div id="hud">
+    <div id="hud-title">Tidekeeper — Marrow Harbor</div>
+    <div id="hud-right"><span id="hud-clock">Senja · 17:40</span><span id="hud-steps">Langkah: 0</span></div>
+  </div>
+  <div id="hint">Klik untuk berjalan &amp; berinteraksi · Esc menutup dialog</div>
+  <div id="dialogue" class="hidden">
+    <div id="dlg-speaker">Tomas</div>
+    <div id="dlg-text"></div>
+    <div id="dlg-choices"></div>
+  </div>
+  <div id="toast" class="hidden"></div>
+  <div id="inventory">
+    <div id="inv-label">Tas Mira</div>
+    <div id="inv-slots"></div>
+    <div id="inv-help">Klik benda untuk memilih · klik benda lain untuk menggabungkan · klik hotspot untuk memakai</div>
+  </div>
+  <div id="title-screen">
+    <div class="panel">
+      <h1>Tidekeeper</h1>
+      <h2>The Last Bell of Marrow Harbor</h2>
+      <p>Air pasang malam ini akan menenggelamkan Marrow Harbor — kecuali seseorang
+      membunyikan lonceng yang tenggelam dan menghidupkan kembali jam pasang.
+      Mira, mekanik pasang surut, adalah orang itu.</p>
+      <p class="howto">Point &amp; click: klik untuk berjalan, klik benda dan orang untuk berinteraksi.
+      Kumpulkan benda di tas, gabungkan, dan pakai di tempat yang tepat.</p>
+      <button id="btn-start">Mulai Petualangan</button>
+      <p class="credit">Game orisinal · gambar, suara &amp; cerita dibuat dengan kode — tanpa aset eksternal.</p>
+    </div>
+  </div>
+  <div id="win-screen" class="hidden">
+    <div class="panel">
+      <h1>Fajar di Marrow Harbor</h1>
+      <p id="win-text">Lonceng berdentang. Lentera menyala. Air pasang berbalik dan fajar
+      naik di atas pelabuhan yang selamat.</p>
+      <p id="win-stats"></p>
+      <button id="btn-again">Main Lagi</button>
+    </div>
+  </div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
